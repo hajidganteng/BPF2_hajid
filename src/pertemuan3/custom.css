@@ -1,0 +1,73 @@
+/* Background utama Ferrari */
+body {
+    font-family: 'Orbitron', Arial, sans-serif;
+    background: radial-gradient(circle at top, #2b0000, #050505);
+    color: #ff3b3b;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Card container Ferrari glow */
+.card {
+    max-width: 600px;
+    margin: 20px auto;
+    background: rgba(20, 0, 0, 0.9);
+    padding: 25px;
+    border-radius: 10px;
+
+    border: 2px solid #ff2800;
+
+    box-shadow:
+        0 0 10px #ff2800,
+        0 0 25px #ff0000,
+        inset 0 0 10px #ffd700;
+}
+
+/* Judul */
+h1 {
+    text-align: center;
+    color: #ff2800;
+
+    text-shadow:
+        0 0 5px #ff2800,
+        0 0 15px #ff0000,
+        0 0 25px #ffd700;
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f5f5f5;
+}
+
+/* Garis */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #ff0000,
+        #ffd700,
+        #ff0000
+    );
+
+    box-shadow:
+        0 0 5px #ff2800,
+        0 0 10px #ffd700;
+
+    margin: 15px 0;
+}
+
+/* Greeting */
+small {
+    display: block;
+    font-style: italic;
+    text-align: center;
+    color: #ffd700;
+    margin-top: 10px;
+
+    text-shadow:
+        0 0 5px #ffd700,
+        0 0 10px #ff2800;
+}
